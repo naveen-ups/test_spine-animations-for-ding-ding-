@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/animatedgamecard.tsx","./src/components/featuredanimationscarousel.tsx","./src/components/premiumanimationsgrid.tsx","./src/components/spineshowcase.tsx","./src/components/index.ts","./src/spine/spinestage.tsx","./src/spine/animationconfig.ts"],"version":"5.9.3"}
